@@ -10,7 +10,7 @@ use anyhow::{Context, Result, ensure};
 use iracing_irsdk::{
     DiskSubHeader, Header, StatusField, VariableBuffer, VariableHeader, VariableType,
 };
-use rand::{Rng, SeedableRng};
+use rand::{RngExt, SeedableRng};
 use rand_chacha::ChaCha8Rng;
 use sha2::{Digest, Sha256};
 use zerocopy::IntoBytes;
