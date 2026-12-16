@@ -309,7 +309,7 @@ mod tests {
             ("cargo codspeed build", "cargo build"),
             ("mode: simulation", "mode: walltime"),
             (
-                "CodSpeedHQ/action@373d6868929f444bc08d901fd0eb0ad52a8875ea",
+                "CodSpeedHQ/action@b1f28b5eccf7cb5bfe6a2a89cb3053eb67f1150c",
                 "CodSpeedHQ/action@v5",
             ),
             (
