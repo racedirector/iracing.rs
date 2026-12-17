@@ -45,7 +45,7 @@ tracing = "0.1.41"
 tracing-subscriber = { version = "0.3", features = ["fmt", "env-filter"] }
 type-layout = "0.2.0"
 widestring = "1.2.1"
-windows = "0.62.0"
+windows = "0.101.0"
 zerocopy = { version = "0.8.48", features = ["derive", "std"] }
 
 [workspace.lints.rust]
